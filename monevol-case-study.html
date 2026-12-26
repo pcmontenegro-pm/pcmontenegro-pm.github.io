@@ -12,11 +12,11 @@
 <style>
 /* ── TOKENS ─────────────────────────────────────────────────── */
 :root {
-  --navy:   #0A1226; --navy2:  #111D35; --navy3:  #1A2A44;
-  --gold:   #C4A05A; --gold2:  #DDB870; --gold3:  #F0DFB8;
+  --navy:   #0D1B2A; --navy2:  #111D35; --navy3:  #1A2A44;
+  --gold:   #C9A84C; --gold2:  #DDB870; --gold3:  #F0DFB8;
   --cream:  #FAF7F2; --cream2: #F0EBE1;
   --white:  #FFFFFF; --muted:  #7A8599;--muted2: #5A6478; --muted2: #6B7585;
-  --border: rgba(196,160,90,.14); --border2: rgba(255,255,255,.06);
+  --border: rgba(201,168,76,.14); --border2: rgba(255,255,255,.06);
   --green:  #2D7A5F; --green2: #3DAA85;
   --serif:  'Cormorant Garamond', Georgia, serif;
   --sans:   'DM Sans', sans-serif;
@@ -48,7 +48,7 @@ nav {
   position:sticky; top:0; z-index:200;
   padding:0 48px; height:60px;
   display:flex; align-items:center; justify-content:space-between;
-  background:rgba(10,18,38,.94); backdrop-filter:blur(20px);
+  background:rgba(13,27,42,.94); backdrop-filter:blur(20px);
   border-bottom:1px solid var(--border2);
 }
 .nav-brand { font-family:var(--serif); font-size:15px; font-style:italic; font-weight:300; color:var(--gold); }
@@ -310,7 +310,7 @@ nav {
 .matrix-cell.highlight { background:rgba(180,150,90,.06); }
 .matrix-quadrant { font-family:var(--mono); font-size:9px; letter-spacing:.1em; color:var(--gold); text-transform:uppercase; margin-bottom:10px; }
 .matrix-cell.highlight .matrix-quadrant { color:var(--gold2); }
-.matrix-cell:not(.highlight) .matrix-quadrant { color:rgba(196,160,90,.6); }
+.matrix-cell:not(.highlight) .matrix-quadrant { color:rgba(201,168,76,.6); }
 .matrix-items { display:flex; flex-direction:column; gap:6px; }
 .matrix-item { display:flex; align-items:center; gap:8px; font-size:13px; color:var(--cream); }
 .matrix-dot { width:6px; height:6px; border-radius:50%; flex-shrink:0; }
@@ -709,11 +709,11 @@ footer { border-top:1px solid var(--border); padding:24px 48px; display:flex; ju
     <div class="insight-grid">
       <div class="insight-card reveal">
         <div class="insight-icon"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <polyline points="2,15 7,9 11,12 16,5" stroke="rgba(196,160,90,.75)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="7" cy="9" r="1.5" fill="rgba(196,160,90,.6)"/>
-      <circle cx="11" cy="12" r="1.5" fill="rgba(196,160,90,.6)"/>
+      <polyline points="2,15 7,9 11,12 16,5" stroke="rgba(201,168,76,.75)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="7" cy="9" r="1.5" fill="rgba(201,168,76,.6)"/>
+      <circle cx="11" cy="12" r="1.5" fill="rgba(201,168,76,.6)"/>
       <circle cx="16" cy="5" r="1.5" fill="rgba(90,180,130,.7)"/>
-      <line x1="2" y1="17" x2="18" y2="17" stroke="rgba(196,160,90,.3)" stroke-width="1"/>
+      <line x1="2" y1="17" x2="18" y2="17" stroke="rgba(201,168,76,.3)" stroke-width="1"/>
     </svg></div>
         <div class="insight-title" data-en="Invisible spending patterns" data-es="Patrones de gasto invisibles">Invisible spending patterns</div>
         <div class="insight-body" data-en="Users couldn't explain where their money went. Not because of recklessness — but because no tool showed them. Expense visibility was the single most-requested capability." data-es="Los usuarios no podían explicar a dónde fue su dinero. No por descuido — sino porque ninguna herramienta se los mostraba. La visibilidad de gastos fue la capacidad más solicitada.">Users couldn't explain where their money went. Not because of recklessness — but because no tool showed them. Expense visibility was the single most-requested capability.</div>
@@ -721,30 +721,30 @@ footer { border-top:1px solid var(--border); padding:24px 48px; display:flex; ju
       </div>
       <div class="insight-card reveal">
         <div class="insight-icon"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M4 10a6 6 0 016-6 6 6 0 014.2 1.7L16 8" stroke="rgba(196,160,90,.75)" stroke-width="1.2" stroke-linecap="round"/>
-      <path d="M16 10a6 6 0 01-6 6 6 6 0 01-4.2-1.7L4 12" stroke="rgba(196,160,90,.55)" stroke-width="1.2" stroke-linecap="round"/>
-      <polyline points="14,6 16,8 18,6" stroke="rgba(196,160,90,.75)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-      <polyline points="6,14 4,12 2,14" stroke="rgba(196,160,90,.55)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M4 10a6 6 0 016-6 6 6 0 014.2 1.7L16 8" stroke="rgba(201,168,76,.75)" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M16 10a6 6 0 01-6 6 6 6 0 01-4.2-1.7L4 12" stroke="rgba(201,168,76,.55)" stroke-width="1.2" stroke-linecap="round"/>
+      <polyline points="14,6 16,8 18,6" stroke="rgba(201,168,76,.75)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="6,14 4,12 2,14" stroke="rgba(201,168,76,.55)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
     </svg></div>
         <div class="insight-title" data-en="Unstable, irregular income" data-es="Ingresos inestables e irregulares">Unstable, irregular income</div>
         <div class="insight-body" data-en="Many participants combined part-time work, freelance income, and informal gigs. Monthly budgeting tools built for fixed salaries didn't fit. The product needed to handle income volatility natively." data-es="Muchos participantes combinaban trabajo a tiempo parcial, ingresos freelance y trabajos informales. Las herramientas de presupuesto mensual diseñadas para salarios fijos no encajaban. El producto necesitaba manejar la volatilidad de ingresos nativamente.">Many participants combined part-time work, freelance income, and informal gigs. Monthly budgeting tools built for fixed salaries didn't fit. The product needed to handle income volatility natively.</div>
         <div class="insight-quote" data-en="&quot;I make different money each month. Apps for saving assume I know what I'll earn.&quot;" data-es="&quot;Gano diferente cada mes. Las apps de ahorro asumen que sé cuánto voy a ganar.&quot;">"I make different money each month. Apps for saving assume I know what I'll earn."</div>
       </div>
       <div class="insight-card reveal">
-        <div class="insight-icon"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="9" stroke="rgba(196,160,90,.5)" stroke-width="1"/><circle cx="11" cy="11" r="5" stroke="rgba(196,160,90,.65)" stroke-width="1"/><circle cx="11" cy="11" r="2" fill="rgba(196,160,90,.85)"/></svg></div>
+        <div class="insight-icon"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="9" stroke="rgba(201,168,76,.5)" stroke-width="1"/><circle cx="11" cy="11" r="5" stroke="rgba(201,168,76,.65)" stroke-width="1"/><circle cx="11" cy="11" r="2" fill="rgba(201,168,76,.85)"/></svg></div>
         <div class="insight-title" data-en="No savings discipline or system" data-es="Sin disciplina ni sistema de ahorro">No savings discipline or system</div>
         <div class="insight-body" data-en="Saving was viewed as what's left over — not a planned behaviour. Without a dedicated system, savings were the first casualty of unexpected expenses. Goal-based framing was the key motivational trigger." data-es="El ahorro era visto como lo que sobra — no como un comportamiento planificado. Sin un sistema dedicado, los ahorros eran la primera víctima de los gastos inesperados. El encuadre basado en metas fue el disparador motivacional clave.">Saving was viewed as what's left over — not a planned behaviour. Without a dedicated system, savings were the first casualty of unexpected expenses. Goal-based framing was the key motivational trigger.</div>
         <div class="insight-quote" data-en="&quot;I always say I'll save. Then something comes up and it's gone.&quot;" data-es="&quot;Siempre digo que voy a ahorrar. Luego surge algo y se va.&quot;">"I always say I'll save. Then something comes up and it's gone."</div>
       </div>
       <div class="insight-card reveal">
-        <div class="insight-icon"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M4 4h7v14H4z" stroke="rgba(196,160,90,.65)" stroke-width="1.1" fill="rgba(196,160,90,.06)"/><path d="M11 4s2-1.5 6 0v14c-4-1.5-6 0-6 0V4z" stroke="rgba(196,160,90,.5)" stroke-width="1.1" fill="rgba(196,160,90,.04)"/></svg></div>
+        <div class="insight-icon"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><path d="M4 4h7v14H4z" stroke="rgba(201,168,76,.65)" stroke-width="1.1" fill="rgba(201,168,76,.06)"/><path d="M11 4s2-1.5 6 0v14c-4-1.5-6 0-6 0V4z" stroke="rgba(201,168,76,.5)" stroke-width="1.1" fill="rgba(201,168,76,.04)"/></svg></div>
         <div class="insight-title" data-en="Low financial literacy, high desire to learn" data-es="Baja alfabetización financiera, alto deseo de aprender">Low financial literacy, high desire to learn</div>
         <div class="insight-body" data-en="Users expressed strong interest in financial education — but existing content was either too complex or too generic. Contextual, bite-sized tips triggered by their own financial behaviour were highly valued." data-es="Los usuarios expresaron un fuerte interés en la educación financiera — pero el contenido existente era demasiado complejo o genérico. Los consejos breves y contextuales activados por su propio comportamiento financiero eran muy valorados.">Users expressed strong interest in financial education — but existing content was either too complex or too generic. Contextual, bite-sized tips triggered by their own financial behaviour were highly valued.</div>
         <div class="insight-quote" data-en="&quot;I want to understand money better. But finance apps talk like bankers.&quot;" data-es="&quot;Quiero entender mejor el dinero. Pero las apps de finanzas hablan como banqueros.&quot;">"I want to understand money better. But finance apps talk like bankers."</div>
       </div>
       <div class="insight-card reveal">
         <div class="insight-icon"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <polygon points="11,2 4,11 10,11 9,18 16,9 10,9" stroke="rgba(196,160,90,.75)" stroke-width="1.2" fill="rgba(196,160,90,.1)" stroke-linejoin="round"/>
+      <polygon points="11,2 4,11 10,11 9,18 16,9 10,9" stroke="rgba(201,168,76,.75)" stroke-width="1.2" fill="rgba(201,168,76,.1)" stroke-linejoin="round"/>
     </svg></div>
         <div class="insight-title" data-en="Reactive not proactive financial decisions" data-es="Decisiones financieras reactivas, no proactivas">Reactive not proactive financial decisions</div>
         <div class="insight-body" data-en="Without alerts or early warnings, users only noticed budget problems after they happened. A proactive alert system — one that surfaces risk before the crisis — was consistently rated as the most useful potential feature." data-es="Sin alertas o advertencias tempranas, los usuarios solo notaban los problemas de presupuesto después de que ocurrían. Un sistema de alertas proactivo — que muestre el riesgo antes de la crisis — fue consistentemente calificado como la característica potencial más útil.">Without alerts or early warnings, users only noticed budget problems after they happened. A proactive alert system — one that surfaces risk before the crisis — was consistently rated as the most useful potential feature.</div>
@@ -752,8 +752,8 @@ footer { border-top:1px solid var(--border); padding:24px 48px; display:flex; ju
       </div>
       <div class="insight-card reveal" style="background:rgba(180,150,90,.04);">
         <div class="insight-icon"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="8.5" cy="8.5" r="5.5" stroke="rgba(196,160,90,.7)" stroke-width="1.2"/>
-      <line x1="13" y1="13" x2="18" y2="18" stroke="rgba(196,160,90,.7)" stroke-width="1.5" stroke-linecap="round"/>
+      <circle cx="8.5" cy="8.5" r="5.5" stroke="rgba(201,168,76,.7)" stroke-width="1.2"/>
+      <line x1="13" y1="13" x2="18" y2="18" stroke="rgba(201,168,76,.7)" stroke-width="1.5" stroke-linecap="round"/>
     </svg></div>
         <div class="insight-title" data-en="Research methodology" data-es="Metodología de investigación">Research methodology</div>
         <div class="insight-body">
@@ -1368,31 +1368,31 @@ footer { border-top:1px solid var(--border); padding:24px 48px; display:flex; ju
     <div class="rel-grid">
       <div class="rel-item reveal">
         <div class="rel-icon"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M2 17h16M3 17v-6M7 17v-6M13 17v-6M17 17v-6" stroke="rgba(196,160,90,.65)" stroke-width="1.2" stroke-linecap="round"/>
-      <rect x="2" y="11" width="16" height="0" fill="none" stroke="rgba(196,160,90,.3)" stroke-width="1"/>
-      <polygon points="10,3 2,11 18,11" stroke="rgba(196,160,90,.7)" stroke-width="1.2" stroke-linejoin="round" fill="rgba(196,160,90,.07)"/>
+      <path d="M2 17h16M3 17v-6M7 17v-6M13 17v-6M17 17v-6" stroke="rgba(201,168,76,.65)" stroke-width="1.2" stroke-linecap="round"/>
+      <rect x="2" y="11" width="16" height="0" fill="none" stroke="rgba(201,168,76,.3)" stroke-width="1"/>
+      <polygon points="10,3 2,11 18,11" stroke="rgba(201,168,76,.7)" stroke-width="1.2" stroke-linejoin="round" fill="rgba(201,168,76,.07)"/>
     </svg></div>
         <div class="rel-title" data-en="Payments & collections fintech" data-es="Fintech de pagos y cobranza">Payments & collections fintech</div>
         <div class="rel-body" data-en="Direct debit, recurring collections, and SEPA-equivalent systems all serve the same problem: making complex payment infrastructure simple for end users. Monevol's user research methodology — interviewing across economic segments, identifying behavioural blockers — is the same discipline." data-es="El débito directo, las cobranzas recurrentes y los sistemas equivalentes a SEPA sirven el mismo problema: hacer que la infraestructura de pago compleja sea simple para los usuarios finales. La metodología de investigación de usuario de Monevol — entrevistando en segmentos económicos, identificando bloqueadores conductuales — es la misma disciplina.">Direct debit, recurring collections, and SEPA-equivalent systems all serve the same problem: making complex payment infrastructure simple for end users. Monevol's user research methodology — interviewing across economic segments, identifying behavioural blockers — is the same discipline.</div>
       </div>
       <div class="rel-item reveal">
         <div class="rel-icon"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <rect x="2" y="3" width="16" height="14" rx="2" stroke="rgba(196,160,90,.65)" stroke-width="1.2" fill="rgba(196,160,90,.04)"/>
-      <line x1="2" y1="7" x2="18" y2="7" stroke="rgba(196,160,90,.4)" stroke-width="1"/>
-      <circle cx="4.5" cy="5" r=".8" fill="rgba(196,160,90,.5)"/>
-      <circle cx="7" cy="5" r=".8" fill="rgba(196,160,90,.35)"/>
-      <rect x="5" y="10" width="10" height="1.5" rx=".5" fill="rgba(196,160,90,.25)"/>
-      <rect x="5" y="13" width="7" height="1.5" rx=".5" fill="rgba(196,160,90,.18)"/>
+      <rect x="2" y="3" width="16" height="14" rx="2" stroke="rgba(201,168,76,.65)" stroke-width="1.2" fill="rgba(201,168,76,.04)"/>
+      <line x1="2" y1="7" x2="18" y2="7" stroke="rgba(201,168,76,.4)" stroke-width="1"/>
+      <circle cx="4.5" cy="5" r=".8" fill="rgba(201,168,76,.5)"/>
+      <circle cx="7" cy="5" r=".8" fill="rgba(201,168,76,.35)"/>
+      <rect x="5" y="10" width="10" height="1.5" rx=".5" fill="rgba(201,168,76,.25)"/>
+      <rect x="5" y="13" width="7" height="1.5" rx=".5" fill="rgba(201,168,76,.18)"/>
     </svg></div>
         <div class="rel-title" data-en="Consumer & digital banking products" data-es="Productos de banca digital y consumer">Consumer & digital banking products</div>
         <div class="rel-body" data-en="Building for underserved users requires the same PM skills as building for any user — discovery, prioritisation, metric definition, and ruthless scope management. The constraint of zero tolerance for complexity produces better product instincts than building for sophisticated users." data-es="Construir para usuarios desatendidos requiere las mismas habilidades de PM que construir para cualquier usuario — discovery, priorización, definición de métricas y gestión implacable del alcance. La restricción de cero tolerancia a la complejidad produce mejores instintos de producto que construir para usuarios sofisticados.">Building for underserved users requires the same PM skills as building for any user — discovery, prioritisation, metric definition, and ruthless scope management. The constraint of zero tolerance for complexity produces better product instincts than building for sophisticated users.</div>
       </div>
       <div class="rel-item reveal">
         <div class="rel-icon"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M4 10a6 6 0 016-6 6 6 0 014.2 1.7L16 8" stroke="rgba(196,160,90,.75)" stroke-width="1.2" stroke-linecap="round"/>
-      <path d="M16 10a6 6 0 01-6 6 6 6 0 01-4.2-1.7L4 12" stroke="rgba(196,160,90,.55)" stroke-width="1.2" stroke-linecap="round"/>
-      <polyline points="14,6 16,8 18,6" stroke="rgba(196,160,90,.75)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-      <polyline points="6,14 4,12 2,14" stroke="rgba(196,160,90,.55)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M4 10a6 6 0 016-6 6 6 0 014.2 1.7L16 8" stroke="rgba(201,168,76,.75)" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M16 10a6 6 0 01-6 6 6 6 0 01-4.2-1.7L4 12" stroke="rgba(201,168,76,.55)" stroke-width="1.2" stroke-linecap="round"/>
+      <polyline points="14,6 16,8 18,6" stroke="rgba(201,168,76,.75)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <polyline points="6,14 4,12 2,14" stroke="rgba(201,168,76,.55)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
     </svg></div>
         <div class="rel-title" data-en="Engagement & retention products" data-es="Productos de engagement y retención">Engagement & retention products</div>
         <div class="rel-body" data-en="Growth loops, habit formation, contextual nudges, and behavioural engagement design are increasingly central to fintech retention strategy. Monevol was designed around these principles from the first interview — not retrofitted after MVP." data-es="Los bucles de crecimiento, la formación de hábitos, los nudges contextuales y el diseño de engagement conductual son cada vez más centrales en la estrategia de retención fintech. Monevol fue diseñado alrededor de estos principios desde la primera entrevista — no retrofiteado después del MVP.">Growth loops, habit formation, contextual nudges, and behavioural engagement design are increasingly central to fintech retention strategy. Monevol was designed around these principles from the first interview — not retrofitted after MVP.</div>
