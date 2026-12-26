@@ -4,98 +4,98 @@
 const ICO = {
   // Location pin — minimal
   location: `<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <circle cx="9" cy="7" r="2.5" stroke="rgba(196,160,90,.8)" stroke-width="1.2"/>
-    <path d="M9 2C6.24 2 4 4.24 4 7c0 4 5 9 5 9s5-5 5-9c0-2.76-2.24-5-5-5z" stroke="rgba(196,160,90,.8)" stroke-width="1.2" fill="none"/>
+    <circle cx="9" cy="7" r="2.5" stroke="rgba(201,168,76,.8)" stroke-width="1.2"/>
+    <path d="M9 2C6.24 2 4 4.24 4 7c0 4 5 9 5 9s5-5 5-9c0-2.76-2.24-5-5-5z" stroke="rgba(201,168,76,.8)" stroke-width="1.2" fill="none"/>
   </svg>`,
   // Target/role
   target: `<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <circle cx="9" cy="9" r="7" stroke="rgba(196,160,90,.5)" stroke-width="1"/>
-    <circle cx="9" cy="9" r="4" stroke="rgba(196,160,90,.7)" stroke-width="1"/>
-    <circle cx="9" cy="9" r="1.5" fill="rgba(196,160,90,.9)"/>
+    <circle cx="9" cy="9" r="7" stroke="rgba(201,168,76,.5)" stroke-width="1"/>
+    <circle cx="9" cy="9" r="4" stroke="rgba(201,168,76,.7)" stroke-width="1"/>
+    <circle cx="9" cy="9" r="1.5" fill="rgba(201,168,76,.9)"/>
   </svg>`,
   // Clock
   clock: `<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <circle cx="9" cy="9" r="7" stroke="rgba(196,160,90,.8)" stroke-width="1.2"/>
-    <path d="M9 5v4l2.5 2.5" stroke="rgba(196,160,90,.8)" stroke-width="1.2" stroke-linecap="round"/>
+    <circle cx="9" cy="9" r="7" stroke="rgba(201,168,76,.8)" stroke-width="1.2"/>
+    <path d="M9 5v4l2.5 2.5" stroke="rgba(201,168,76,.8)" stroke-width="1.2" stroke-linecap="round"/>
   </svg>`,
   // Language/speech
   language: `<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M3 4h8M7 4v2M3 7h5" stroke="rgba(196,160,90,.8)" stroke-width="1.2" stroke-linecap="round"/>
-    <path d="M9 9l2 2 2-2m0 0l1.5 3.5" stroke="rgba(196,160,90,.8)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M11 11c.5.8 1.5 1.5 3 2" stroke="rgba(196,160,90,.8)" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M3 4h8M7 4v2M3 7h5" stroke="rgba(201,168,76,.8)" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M9 9l2 2 2-2m0 0l1.5 3.5" stroke="rgba(201,168,76,.8)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M11 11c.5.8 1.5 1.5 3 2" stroke="rgba(201,168,76,.8)" stroke-width="1.2" stroke-linecap="round"/>
   </svg>`,
   // Document/CV
   document: `<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <rect x="3.5" y="2" width="11" height="14" rx="1.5" stroke="rgba(196,160,90,.8)" stroke-width="1.2"/>
-    <path d="M6 6h6M6 9h6M6 12h4" stroke="rgba(196,160,90,.6)" stroke-width="1" stroke-linecap="round"/>
+    <rect x="3.5" y="2" width="11" height="14" rx="1.5" stroke="rgba(201,168,76,.8)" stroke-width="1.2"/>
+    <path d="M6 6h6M6 9h6M6 12h4" stroke="rgba(201,168,76,.6)" stroke-width="1" stroke-linecap="round"/>
   </svg>`,
   // Email/envelope
   email: `<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <rect x="2" y="4" width="14" height="10" rx="1.5" stroke="rgba(196,160,90,.8)" stroke-width="1.2"/>
-    <path d="M2 6l7 5 7-5" stroke="rgba(196,160,90,.8)" stroke-width="1.2" stroke-linecap="round"/>
+    <rect x="2" y="4" width="14" height="10" rx="1.5" stroke="rgba(201,168,76,.8)" stroke-width="1.2"/>
+    <path d="M2 6l7 5 7-5" stroke="rgba(201,168,76,.8)" stroke-width="1.2" stroke-linecap="round"/>
   </svg>`,
   // LinkedIn — abstract professional network
   network: `<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <circle cx="4" cy="9" r="2" stroke="rgba(196,160,90,.8)" stroke-width="1.1"/>
-    <circle cx="14" cy="4" r="2" stroke="rgba(196,160,90,.8)" stroke-width="1.1"/>
-    <circle cx="14" cy="14" r="2" stroke="rgba(196,160,90,.8)" stroke-width="1.1"/>
-    <path d="M6 8.5l6-3.5M6 9.5l6 3.5" stroke="rgba(196,160,90,.5)" stroke-width="1" stroke-linecap="round"/>
+    <circle cx="4" cy="9" r="2" stroke="rgba(201,168,76,.8)" stroke-width="1.1"/>
+    <circle cx="14" cy="4" r="2" stroke="rgba(201,168,76,.8)" stroke-width="1.1"/>
+    <circle cx="14" cy="14" r="2" stroke="rgba(201,168,76,.8)" stroke-width="1.1"/>
+    <path d="M6 8.5l6-3.5M6 9.5l6 3.5" stroke="rgba(201,168,76,.5)" stroke-width="1" stroke-linecap="round"/>
   </svg>`,
   // Book/fiction
   book: `<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M4 3h6v14H4z" stroke="rgba(196,160,90,.7)" stroke-width="1.2" fill="rgba(196,160,90,.06)"/>
-    <path d="M10 3s2-1 5 0v14c-3-1-5 0-5 0V3z" stroke="rgba(196,160,90,.7)" stroke-width="1.2" fill="rgba(196,160,90,.04)"/>
-    <path d="M6 7h3M6 10h3" stroke="rgba(196,160,90,.45)" stroke-width="1" stroke-linecap="round"/>
+    <path d="M4 3h6v14H4z" stroke="rgba(201,168,76,.7)" stroke-width="1.2" fill="rgba(201,168,76,.06)"/>
+    <path d="M10 3s2-1 5 0v14c-3-1-5 0-5 0V3z" stroke="rgba(201,168,76,.7)" stroke-width="1.2" fill="rgba(201,168,76,.04)"/>
+    <path d="M6 7h3M6 10h3" stroke="rgba(201,168,76,.45)" stroke-width="1" stroke-linecap="round"/>
   </svg>`,
   // Film/cinema
   film: `<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <rect x="2" y="4" width="16" height="12" rx="1.5" stroke="rgba(196,160,90,.7)" stroke-width="1.2"/>
-    <path d="M7 4v12M13 4v12" stroke="rgba(196,160,90,.4)" stroke-width="1"/>
-    <rect x="3" y="6" width="2" height="2" rx=".3" fill="rgba(196,160,90,.5)"/>
-    <rect x="3" y="12" width="2" height="2" rx=".3" fill="rgba(196,160,90,.5)"/>
-    <rect x="15" y="6" width="2" height="2" rx=".3" fill="rgba(196,160,90,.5)"/>
-    <rect x="15" y="12" width="2" height="2" rx=".3" fill="rgba(196,160,90,.5)"/>
-    <polygon points="8.5,8 8.5,12 13,10" fill="rgba(196,160,90,.4)"/>
+    <rect x="2" y="4" width="16" height="12" rx="1.5" stroke="rgba(201,168,76,.7)" stroke-width="1.2"/>
+    <path d="M7 4v12M13 4v12" stroke="rgba(201,168,76,.4)" stroke-width="1"/>
+    <rect x="3" y="6" width="2" height="2" rx=".3" fill="rgba(201,168,76,.5)"/>
+    <rect x="3" y="12" width="2" height="2" rx=".3" fill="rgba(201,168,76,.5)"/>
+    <rect x="15" y="6" width="2" height="2" rx=".3" fill="rgba(201,168,76,.5)"/>
+    <rect x="15" y="12" width="2" height="2" rx=".3" fill="rgba(201,168,76,.5)"/>
+    <polygon points="8.5,8 8.5,12 13,10" fill="rgba(201,168,76,.4)"/>
   </svg>`,
   // Cycling/wheel
   cycle: `<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <circle cx="5" cy="13" r="3.5" stroke="rgba(196,160,90,.7)" stroke-width="1.2"/>
-    <circle cx="15" cy="13" r="3.5" stroke="rgba(196,160,90,.7)" stroke-width="1.2"/>
-    <path d="M10 5l-5 8h10L10 5z" stroke="rgba(196,160,90,.6)" stroke-width="1.1" fill="none" stroke-linejoin="round"/>
-    <circle cx="10" cy="5" r="1.2" fill="rgba(196,160,90,.7)"/>
-    <path d="M8 5h5" stroke="rgba(196,160,90,.5)" stroke-width="1" stroke-linecap="round"/>
+    <circle cx="5" cy="13" r="3.5" stroke="rgba(201,168,76,.7)" stroke-width="1.2"/>
+    <circle cx="15" cy="13" r="3.5" stroke="rgba(201,168,76,.7)" stroke-width="1.2"/>
+    <path d="M10 5l-5 8h10L10 5z" stroke="rgba(201,168,76,.6)" stroke-width="1.1" fill="none" stroke-linejoin="round"/>
+    <circle cx="10" cy="5" r="1.2" fill="rgba(201,168,76,.7)"/>
+    <path d="M8 5h5" stroke="rgba(201,168,76,.5)" stroke-width="1" stroke-linecap="round"/>
   </svg>`,
   // Payments chip
   payments: `<svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <rect x="1" y="3" width="12" height="8" rx="1.5" stroke="rgba(196,160,90,.7)" stroke-width="1"/>
-    <path d="M1 6h12" stroke="rgba(196,160,90,.7)" stroke-width="1"/>
-    <rect x="3" y="8" width="3" height="1.5" rx=".3" fill="rgba(196,160,90,.45)"/>
+    <rect x="1" y="3" width="12" height="8" rx="1.5" stroke="rgba(201,168,76,.7)" stroke-width="1"/>
+    <path d="M1 6h12" stroke="rgba(201,168,76,.7)" stroke-width="1"/>
+    <rect x="3" y="8" width="3" height="1.5" rx=".3" fill="rgba(201,168,76,.45)"/>
   </svg>`,
   // PM backlog
   pm: `<svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <rect x="2" y="1" width="10" height="12" rx="1.2" stroke="rgba(196,160,90,.7)" stroke-width="1"/>
-    <path d="M4 4h6M4 7h6M4 10h4" stroke="rgba(196,160,90,.5)" stroke-width="1" stroke-linecap="round"/>
+    <rect x="2" y="1" width="10" height="12" rx="1.2" stroke="rgba(201,168,76,.7)" stroke-width="1"/>
+    <path d="M4 4h6M4 7h6M4 10h4" stroke="rgba(201,168,76,.5)" stroke-width="1" stroke-linecap="round"/>
   </svg>`,
   // Tech/gear
   tech: `<svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <circle cx="7" cy="7" r="2" stroke="rgba(196,160,90,.7)" stroke-width="1"/>
-    <path d="M7 1v2M7 11v2M1 7h2M11 7h2M3 3l1.4 1.4M9.6 9.6L11 11M3 11l1.4-1.4M9.6 4.4L11 3" stroke="rgba(196,160,90,.6)" stroke-width="1" stroke-linecap="round"/>
+    <circle cx="7" cy="7" r="2" stroke="rgba(201,168,76,.7)" stroke-width="1"/>
+    <path d="M7 1v2M7 11v2M1 7h2M11 7h2M3 3l1.4 1.4M9.6 9.6L11 11M3 11l1.4-1.4M9.6 4.4L11 3" stroke="rgba(201,168,76,.6)" stroke-width="1" stroke-linecap="round"/>
   </svg>`,
   // Research/magnifier
   research: `<svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <circle cx="5.5" cy="5.5" r="3.5" stroke="rgba(196,160,90,.7)" stroke-width="1"/>
-    <path d="M8.5 8.5L12 12" stroke="rgba(196,160,90,.7)" stroke-width="1.2" stroke-linecap="round"/>
+    <circle cx="5.5" cy="5.5" r="3.5" stroke="rgba(201,168,76,.7)" stroke-width="1"/>
+    <path d="M8.5 8.5L12 12" stroke="rgba(201,168,76,.7)" stroke-width="1.2" stroke-linecap="round"/>
   </svg>`,
   // Rocket/delivery
   rocket: `<svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M7 2C7 2 10 4 10 8L7 11 4 8C4 4 7 2 7 2z" stroke="rgba(196,160,90,.7)" stroke-width="1" fill="rgba(196,160,90,.07)"/>
-    <circle cx="7" cy="6.5" r="1.2" fill="rgba(196,160,90,.6)"/>
-    <path d="M4 8l-1.5 1.5M10 8l1.5 1.5" stroke="rgba(196,160,90,.4)" stroke-width="1" stroke-linecap="round"/>
+    <path d="M7 2C7 2 10 4 10 8L7 11 4 8C4 4 7 2 7 2z" stroke="rgba(201,168,76,.7)" stroke-width="1" fill="rgba(201,168,76,.07)"/>
+    <circle cx="7" cy="6.5" r="1.2" fill="rgba(201,168,76,.6)"/>
+    <path d="M4 8l-1.5 1.5M10 8l1.5 1.5" stroke="rgba(201,168,76,.4)" stroke-width="1" stroke-linecap="round"/>
   </svg>`,
   // Tools/wrench
   tools: `<svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M9 2a3 3 0 00-3 3 3 3 0 003 3 3 3 0 000-6z" stroke="rgba(196,160,90,.7)" stroke-width="1" fill="none"/>
-    <path d="M7.5 7.5L3 12" stroke="rgba(196,160,90,.7)" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M9 2a3 3 0 00-3 3 3 3 0 003 3 3 3 0 000-6z" stroke="rgba(201,168,76,.7)" stroke-width="1" fill="none"/>
+    <path d="M7.5 7.5L3 12" stroke="rgba(201,168,76,.7)" stroke-width="1.5" stroke-linecap="round"/>
   </svg>`,
 };
 
@@ -244,32 +244,32 @@ function renderBackground(lang) {
 const PROD_ICONS_SVG = [
   // Template
   `<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <rect x="4" y="4" width="28" height="28" rx="4" stroke="rgba(196,160,90,.5)" stroke-width="1.5" fill="rgba(196,160,90,.06)"/>
-    <path d="M10 12h16M10 17h16M10 22h10" stroke="rgba(196,160,90,.7)" stroke-width="1.5" stroke-linecap="round"/>
-    <rect x="22" y="20" width="8" height="6" rx="1" stroke="rgba(196,160,90,.4)" stroke-width="1" fill="rgba(196,160,90,.08)"/>
+    <rect x="4" y="4" width="28" height="28" rx="4" stroke="rgba(201,168,76,.5)" stroke-width="1.5" fill="rgba(201,168,76,.06)"/>
+    <path d="M10 12h16M10 17h16M10 22h10" stroke="rgba(201,168,76,.7)" stroke-width="1.5" stroke-linecap="round"/>
+    <rect x="22" y="20" width="8" height="6" rx="1" stroke="rgba(201,168,76,.4)" stroke-width="1" fill="rgba(201,168,76,.08)"/>
   </svg>`,
   // Guide/book
   `<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M8 6h14l6 6v18H8V6z" stroke="rgba(196,160,90,.5)" stroke-width="1.5" fill="rgba(196,160,90,.06)"/>
-    <path d="M22 6v6h6" stroke="rgba(196,160,90,.4)" stroke-width="1.2" fill="none"/>
-    <path d="M12 16h12M12 20h12M12 24h8" stroke="rgba(196,160,90,.6)" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M8 6h14l6 6v18H8V6z" stroke="rgba(201,168,76,.5)" stroke-width="1.5" fill="rgba(201,168,76,.06)"/>
+    <path d="M22 6v6h6" stroke="rgba(201,168,76,.4)" stroke-width="1.2" fill="none"/>
+    <path d="M12 16h12M12 20h12M12 24h8" stroke="rgba(201,168,76,.6)" stroke-width="1.2" stroke-linecap="round"/>
   </svg>`,
   // Matrix/grid
   `<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <rect x="4" y="4" width="28" height="28" rx="3" stroke="rgba(196,160,90,.4)" stroke-width="1.2" fill="none"/>
-    <line x1="4" y1="13" x2="32" y2="13" stroke="rgba(196,160,90,.35)" stroke-width="1"/>
-    <line x1="4" y1="22" x2="32" y2="22" stroke="rgba(196,160,90,.35)" stroke-width="1"/>
-    <line x1="14" y1="4" x2="14" y2="32" stroke="rgba(196,160,90,.35)" stroke-width="1"/>
-    <line x1="23" y1="4" x2="23" y2="32" stroke="rgba(196,160,90,.35)" stroke-width="1"/>
-    <rect x="15" y="5" width="7" height="7" rx="1" fill="rgba(196,160,90,.18)"/>
+    <rect x="4" y="4" width="28" height="28" rx="3" stroke="rgba(201,168,76,.4)" stroke-width="1.2" fill="none"/>
+    <line x1="4" y1="13" x2="32" y2="13" stroke="rgba(201,168,76,.35)" stroke-width="1"/>
+    <line x1="4" y1="22" x2="32" y2="22" stroke="rgba(201,168,76,.35)" stroke-width="1"/>
+    <line x1="14" y1="4" x2="14" y2="32" stroke="rgba(201,168,76,.35)" stroke-width="1"/>
+    <line x1="23" y1="4" x2="23" y2="32" stroke="rgba(201,168,76,.35)" stroke-width="1"/>
+    <rect x="15" y="5" width="7" height="7" rx="1" fill="rgba(201,168,76,.18)"/>
     <rect x="5" y="14" width="7" height="7" rx="1" fill="rgba(90,180,130,.15)"/>
-    <rect x="24" y="23" width="7" height="7" rx="1" fill="rgba(196,160,90,.1)"/>
+    <rect x="24" y="23" width="7" height="7" rx="1" fill="rgba(201,168,76,.1)"/>
   </svg>`,
   // Financial OS — coin/chart
   `<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <circle cx="18" cy="18" r="13" stroke="rgba(196,160,90,.5)" stroke-width="1.5" fill="rgba(196,160,90,.05)"/>
-    <path d="M18 10v3M18 23v3" stroke="rgba(196,160,90,.6)" stroke-width="1.5" stroke-linecap="round"/>
-    <path d="M14 14s0-2 4-2 4 2 4 2-0 2-4 3-4 3-4 3 0 2 4 2 4-2 4-2" stroke="rgba(196,160,90,.75)" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+    <circle cx="18" cy="18" r="13" stroke="rgba(201,168,76,.5)" stroke-width="1.5" fill="rgba(201,168,76,.05)"/>
+    <path d="M18 10v3M18 23v3" stroke="rgba(201,168,76,.6)" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M14 14s0-2 4-2 4 2 4 2-0 2-4 3-4 3-4 3 0 2 4 2 4-2 4-2" stroke="rgba(201,168,76,.75)" stroke-width="1.3" fill="none" stroke-linecap="round"/>
   </svg>`,
 ];
 
@@ -320,9 +320,9 @@ function renderWriting(lang) {
     <a href="${w.url}" class="writing-card reveal" target="_blank" rel="noopener">
       <div class="writing-icon">
         <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M5 4h9l4 4v11H5V4z" stroke="rgba(196,160,90,.6)" stroke-width="1.2" fill="rgba(196,160,90,.05)"/>
-          <path d="M14 4v4h4" stroke="rgba(196,160,90,.4)" stroke-width="1"/>
-          <path d="M8 10h7M8 13h7M8 16h5" stroke="rgba(196,160,90,.5)" stroke-width="1" stroke-linecap="round"/>
+          <path d="M5 4h9l4 4v11H5V4z" stroke="rgba(201,168,76,.6)" stroke-width="1.2" fill="rgba(201,168,76,.05)"/>
+          <path d="M14 4v4h4" stroke="rgba(201,168,76,.4)" stroke-width="1"/>
+          <path d="M8 10h7M8 13h7M8 16h5" stroke="rgba(201,168,76,.5)" stroke-width="1" stroke-linecap="round"/>
         </svg>
       </div>
       <div class="writing-meta">
